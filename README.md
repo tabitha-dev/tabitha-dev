@@ -8,7 +8,7 @@
 **Frontend engineering, HealthTech workflows, AI quality, and practical automation.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-code.tabitha.dev-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://code.tabitha.dev/)
-[![Book a Call](https://img.shields.io/badge/Book_a_Call-Schedule-16A34A?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://code.tabitha.dev/code/Schedule-a-Meeting/index.html)
+[![Book a Call](https://img.shields.io/badge/Book_a_Call-Schedule-16A34A?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://code.tabitha.dev/code/Schedule-a-Meeting/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tabitha-dev/)
 [![Resume](https://img.shields.io/badge/Resume-View-334155?style=for-the-badge&logo=readthedocs&logoColor=white)](https://code.tabitha.dev/Tabitha_Khadse_Resume_2026.pdf)
 
