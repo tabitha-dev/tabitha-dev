@@ -10,7 +10,7 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-code.tabitha.dev-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://code.tabitha.dev/)
 [![Book a Call](https://img.shields.io/badge/Book_a_Call-Schedule-16A34A?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://code.tabitha.dev/code/Schedule-a-Meeting/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tabitha-dev/)
-[![Resume](https://img.shields.io/badge/Resume-View-334155?style=for-the-badge&logo=readthedocs&logoColor=white)](https://code.tabitha.dev/Tabitha_Khadse_Resume_2026.pdf)
+[![Resume](https://img.shields.io/badge/Resume-View-334155?style=for-the-badge&logo=readthedocs&logoColor=white)](https://code.tabitha.dev/Tabitha_Khadse_Frontend_Engineer_Resume.pdf)
 
 </div>
 
@@ -23,6 +23,8 @@ I am a **frontend-focused software engineer** working at the intersection of **s
 With more than **eight years of healthcare revenue-cycle and administrative experience**, I bring practical domain knowledge into the products I build. I understand the workflows behind claims, denials, eligibility, authorizations, medical billing, payer rules, AR aging, and HIPAA-aware data handling, not just the interfaces surrounding them.
 
 Today, I design and build responsive web applications, healthcare dashboards, automation tools, AI review workflows, client websites, and implementation-ready prototypes.
+
+Beyond my engineering projects, I publish practical software tutorials on [Tabitha Dev](https://www.youtube.com/@tabitha-dev) and built the [Big World learning website](https://code.tabitha.dev/bigworld/) for original family stories and resources. The platform includes [free printable activities](https://code.tabitha.dev/bigworld/printables/), a separate [Big World YouTube channel](https://www.youtube.com/@TabithaRahulAadviksBigWorld), and [Pinterest](https://www.pinterest.com/tabitharahulaadvikbooks/). It demonstrates frontend engineering, accessibility, AI-assisted workflows, content architecture, and QA alongside my core technical work.
 
 My work combines:
 
