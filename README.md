@@ -3,9 +3,11 @@
 
 # 👋 Hi, I'm Tabitha Khadse
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=800&lines=Frontend-Focused+Software+Engineer;Healthcare+%26+RCM+Workflow+Builder;AI+Quality+%26+Workflow+Automation;Technical+Solutions+%26+Forward-Deployed+Fit)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=7C3AED&center=true&vCenter=true&width=800&lines=Software+Engineer;Frontend+%26+Full-Stack+Development;Web+Accessibility+%26+Software+Quality;AI+Integration+%26+Automation)](https://git.io/typing-svg)
 
-**Frontend engineering, HealthTech workflows, AI quality, and practical automation.**
+**Frontend & full-stack development · Web accessibility · AI integration · Workflow automation**
+
+Seeking fully remote, full-time software engineering opportunities.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-code.tabitha.dev-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://code.tabitha.dev/)
 [![Book a Call](https://img.shields.io/badge/Book_a_Call-Schedule-16A34A?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://code.tabitha.dev/code/Schedule-a-Meeting/)
@@ -18,11 +20,13 @@
 
 ## 👩‍💻 About Me
 
-I am a **frontend-focused software engineer** working at the intersection of **software engineering, healthcare operations, AI quality, and workflow automation**.
+I'm a **software engineer** focused on **frontend and full-stack development, web accessibility, AI integration, and workflow automation**. I enjoy solving problems, building things, and translating real-world requirements into functional, accessible, and maintainable applications.
 
-With more than **eight years of healthcare revenue-cycle and administrative experience**, I bring practical domain knowledge into the products I build. I understand the workflows behind claims, denials, eligibility, authorizations, medical billing, payer rules, AR aging, and HIPAA-aware data handling, not just the interfaces surrounding them.
+With **over seven years of healthcare revenue cycle management (RCM) experience**, I bring practical domain knowledge into the products I build. I understand the workflows behind claims, denials, eligibility, authorizations, medical billing, payer rules, AR aging, and HIPAA-aware data handling, not just the interfaces surrounding them.
 
-Today, I design and build responsive web applications, healthcare dashboards, automation tools, AI review workflows, client websites, and implementation-ready prototypes.
+I design, develop, test, deploy, and maintain responsive web applications, dashboards, developer tools, API integrations, and client websites across industries. My healthcare background is additional domain expertise, distinct from my software development experience.
+
+I'm also the creator of **[TabbyGuard](https://github.com/tabitha-dev/TabbyGuard)**, an open-source frontend quality assurance tool available as a [GitHub Action](https://github.com/marketplace/actions/tabbyguard) and [npm package](https://www.npmjs.com/package/tabbyguard). I use AI-assisted development with human oversight, code review, accessibility checks, and evidence-based testing.
 
 Beyond my engineering projects, I publish practical software tutorials on [Tabitha Dev](https://www.youtube.com/@tabitha-dev) and built the [Big World learning website](https://code.tabitha.dev/bigworld/) for original family stories and resources. The platform includes [free printable activities](https://code.tabitha.dev/bigworld/printables/), a separate [Big World YouTube channel](https://www.youtube.com/@TabithaRahulAadviksBigWorld), and [Pinterest](https://www.pinterest.com/tabitharahulaadvikbooks/). It demonstrates frontend engineering, accessibility, AI-assisted workflows, content architecture, and QA alongside my core technical work.
 
@@ -30,8 +34,8 @@ My work combines:
 
 - Clean, responsive frontend development
 - Healthcare and revenue-cycle workflow knowledge
-- Structured and unstructured data validation
-- Human-in-the-loop AI quality review
+- Full-stack development and API integration
+- Browser testing, software quality, and practical AI integration
 - Accessibility and mobile-first design
 - Workflow automation and API integration
 - Technical documentation and stakeholder communication
@@ -40,11 +44,13 @@ My work combines:
 
 ## 💼 Current Work
 
+Volunteer technology contributions and independent development:
+
 | Organization and Role | Current Focus |
 |:---|:---|
-| **Accountability & Hopeful Fridays**<br>Forward-Deployed Engineer and Software Architect Consultant | Platform planning, responsive implementation, technical guidance, forms, donation workflows, and member-portal strategy |
-| **Caprizo Consulting**<br>Founding Software Engineer and Frontend Architect | Client websites, frontend systems, workflow automation, documentation, and reusable delivery standards |
-| **LinkedIn AOR/FMS via GreenLight**<br>AI Trainer and LLM Quality Evaluator | Rubric-based evaluation, factual review, reasoning quality, clarity, helpfulness, and instruction adherence |
+| **Accountability & Hopeful Fridays**<br>Volunteer Forward-Deployed Engineer and Software Architect | Platform planning, responsive implementation, technical guidance, forms, donation workflows, and member-portal strategy |
+| **Caprizo Consulting**<br>Volunteer Founding Software Engineer and Frontend Architect | Client websites, frontend systems, workflow automation, documentation, and reusable delivery standards |
+| **tabitha.dev**<br>Independent Full-Stack Developer and Automation Freelancer | Responsive applications, client websites, API integrations, and workflow automation |
 
 ---
 
@@ -54,7 +60,9 @@ My work combines:
 |:---|:---|
 | 🎨 **Frontend Engineering** | Responsive interfaces, dashboards, forms, component systems, accessible experiences, and mobile-first layouts |
 | 🏥 **Healthcare Software** | RCM analytics, eligibility, authorizations, claims, denial prevention, medical coding, and administrative workflows |
-| 🤖 **AI Quality** | Rubric-based evaluation, human-in-the-loop review, edge-case analysis, structured data validation, and workflow auditability |
+| 🤖 **AI Integration** | Local AI assistants, language-model integrations, AI-assisted development, and human-reviewed workflows |
+| 🛠️ **Full-Stack Development** | APIs, Node.js, Python, SQL, data-driven applications, and deployment |
+| ✅ **Software Quality & Accessibility** | Browser testing, responsive checks, accessibility, debugging, and CI/CD |
 | ⚙️ **Automation** | Voice-to-task workflows, API integrations, Google Apps Script, structured data pipelines, and process improvements |
 | 🧩 **Technical Solutions** | Translating stakeholder needs into usable screens, workflows, documentation, and deployable software |
 
@@ -64,6 +72,7 @@ My work combines:
 
 ### Languages
 
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -86,6 +95,13 @@ My work combines:
 ![Google Sheets](https://img.shields.io/badge/Google_Sheets-34A853?style=flat-square&logo=googlesheets&logoColor=white)
 ![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
 
+### Software Quality and Developer Tools
+
+![Playwright](https://img.shields.io/badge/Playwright-Browser_Testing-2EAD33?style=flat-square)
+![axe-core](https://img.shields.io/badge/axe--core-Accessibility-005A9C?style=flat-square)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-Automation-2088FF?style=flat-square)
+
 ### Tools and Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -99,31 +115,42 @@ My work combines:
 
 ## 📌 Featured GitHub Projects
 
-### 🏥 [NexGen RCM Intelligence](https://github.com/tabitha-dev/Automated-Eligibility-Checker-Bot-)
+### 🛠️ [TabbyGuard](https://github.com/tabitha-dev/TabbyGuard)
 
-An enterprise-style healthcare revenue-cycle simulation combining eligibility verification, AI-assisted clinical coding, payer-call workflows, claims tracking, and denial analytics.
+Open-source TypeScript frontend QA tool that uses Playwright and axe-core to check browser errors, accessibility, responsive layouts and interactions, with screenshots, logs, traces and reports.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://tabitha-dev.github.io/Automated-Eligibility-Checker-Bot-/)
-![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat-square)
-![HealthTech](https://img.shields.io/badge/HealthTech-RCM-0EA5E9?style=flat-square)
-![AI Workflow](https://img.shields.io/badge/AI-Workflow-8B5CF6?style=flat-square)
+[![npm Package](https://img.shields.io/badge/npm-TabbyGuard-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/package/tabbyguard)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub_Marketplace-TabbyGuard-2088FF?style=flat-square&logo=github&logoColor=white)](https://github.com/marketplace/actions/tabbyguard)
 
 ---
 
-### 📈 [Healthcare RCM Analytics Platform](https://github.com/tabitha-dev/RCM-Dashboard-Analytics)
+### 🤖 [JARVIS Local AI](https://github.com/tabitha-dev/jarvis-local-ai)
 
-A revenue-cycle analytics dashboard for monitoring financial KPIs, payer performance, denial trends, AR aging, and operational priorities.
+Local-first Windows voice assistant experiment with Python, speech recognition, Ollama integration, desktop commands and a browser dashboard.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://tabitha-dev.github.io/RCM-Dashboard-Analytics)
-![Dashboard](https://img.shields.io/badge/Dashboard-Analytics-2563EB?style=flat-square)
-![RCM](https://img.shields.io/badge/Healthcare-RCM-0EA5E9?style=flat-square)
-![Data Visualization](https://img.shields.io/badge/Data-Visualization-F97316?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![AI Integration](https://img.shields.io/badge/AI-Integration-8B5CF6?style=flat-square)
+
+---
+
+### 📊 [RaRo Stocks](https://github.com/tabitha-dev/RaRo_Stocks)
+
+Responsive market-data dashboard with scheduled GitHub Actions data updates, API integration, interactive visualizations and browser accessibility checks.
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+---
+
+### 🌐 Client and Nonprofit Websites
+
+Responsive websites and practical business solutions across education, wellness, e-commerce and nonprofit organizations. Explore [the portfolio](https://code.tabitha.dev/#work), [Hopeful Fridays](https://hopefulfridays.org/), [Kidzee Mohan Nagar Baner](https://kidzee-mohannagar-baner.in/), [Minal](https://minal.co.in/), [Sthit Mind Space](https://sthit.life/) and [Buffalo Leather Belts](https://buffaloleatherbelts.store/).
 
 ---
 
 ### 🚀 [Engineering Case Studies Hub](https://github.com/tabitha-dev/Engineering-Case-Studies-Hub)
 
-A React and Tailwind CSS portfolio that organizes engineering work across healthcare, AI quality, workflow automation, and full-stack development.
+A React and Tailwind CSS portfolio that organizes engineering work across frontend and full-stack development, automation, AI integration, and healthcare software.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-Open-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://tabitha-dev.github.io/Engineering-Case-Studies-Hub/)
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -151,6 +178,28 @@ A fully offline dashcam player with dual-camera playback, calendar-based browsin
 ![IndexedDB](https://img.shields.io/badge/IndexedDB-Offline_Storage-0F766E?style=flat-square)
 ![Offline First](https://img.shields.io/badge/Offline--First-Application-334155?style=flat-square)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000000)
+
+---
+
+### 🏥 [NexGen RCM Intelligence](https://github.com/tabitha-dev/Automated-Eligibility-Checker-Bot-)
+
+An enterprise-style healthcare revenue-cycle simulation combining eligibility verification, AI-assisted clinical coding, payer-call workflows, claims tracking, and denial analytics.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://tabitha-dev.github.io/Automated-Eligibility-Checker-Bot-/)
+![JavaScript](https://img.shields.io/badge/JavaScript-Frontend-F7DF1E?style=flat-square)
+![HealthTech](https://img.shields.io/badge/HealthTech-RCM-0EA5E9?style=flat-square)
+![AI Workflow](https://img.shields.io/badge/AI-Workflow-8B5CF6?style=flat-square)
+
+---
+
+### 📈 [Healthcare RCM Analytics Platform](https://github.com/tabitha-dev/RCM-Dashboard-Analytics)
+
+A revenue-cycle analytics dashboard for monitoring financial KPIs, payer performance, denial trends, AR aging, and operational priorities.
+
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open-7C3AED?style=flat-square&logo=googlechrome&logoColor=white)](https://tabitha-dev.github.io/RCM-Dashboard-Analytics)
+![Dashboard](https://img.shields.io/badge/Dashboard-Analytics-2563EB?style=flat-square)
+![RCM](https://img.shields.io/badge/Healthcare-RCM-0EA5E9?style=flat-square)
+![Data Visualization](https://img.shields.io/badge/Data-Visualization-F97316?style=flat-square)
 
 ---
 
@@ -191,8 +240,8 @@ Some of my strongest work is presented as interactive demos, workflow case studi
 - **Voice2Asana**  
   Audio and transcript input converted into reviewed tasks, subtasks, API output, and reusable Asana identifiers
 
-- **Weather Outfit Advisor**  
-  Multi-agent orchestration using specialized weather, stylist, activity, coaching, and safety agents
+- **Wearwise / Weather Outfit Advisor**  
+  Weather-aware responsive outfit planner using transparent recommendation rules; the earlier capstone explored multi-agent orchestration
 
 - **Client and Nonprofit Websites**  
   Responsive websites built for professionals, consulting organizations, and community programs
@@ -203,13 +252,13 @@ Some of my strongest work is presented as interactive demos, workflow case studi
 
 ## 📝 Engineering Notes
 
-I write about the reasoning behind my projects, including workflow design, technical tradeoffs, system architecture, healthcare operations, and AI quality.
+I write about the reasoning behind my projects, including workflow design, technical tradeoffs, system architecture, software quality, accessibility, and healthcare domain applications.
 
-- 📘 [The Strategy Behind the Engineering Hub](https://code.tabitha.dev/articles/portfolio-strategy/index.html)
-- 📊 [What Denial Management Taught Me About Dashboards](https://code.tabitha.dev/articles/denial-management-dashboards/index.html)
-- 🤖 [Why AI Quality Is Workflow Design](https://code.tabitha.dev/articles/ai-quality-workflow-design/index.html)
-- 🏥 [AI Quality Workflow for Healthcare Data](https://code.tabitha.dev/articles/ai-quality-healthcare-data/index.html)
-- 🧩 [Engineering Case Studies Hub Notes](https://code.tabitha.dev/articles/engineering-case-studies-hub/index.html)
+- 📘 [The Strategy Behind the Engineering Hub](https://code.tabitha.dev/articles/portfolio-strategy/)
+- 📊 [What Denial Management Taught Me About Dashboards](https://code.tabitha.dev/articles/denial-management-dashboards/)
+- 🤖 [Why AI Quality Is Workflow Design](https://code.tabitha.dev/articles/ai-quality-workflow-design/)
+- 🏥 [AI Quality Workflow for Healthcare Data](https://code.tabitha.dev/articles/ai-quality-healthcare-data/)
+- 🧩 [Engineering Case Studies Hub Notes](https://code.tabitha.dev/articles/engineering-case-studies-hub/)
 
 ---
 
@@ -262,14 +311,16 @@ I write about the reasoning behind my projects, including workflow design, techn
 
 - Building responsive, accessible frontend products
 - Designing practical healthcare and RCM workflows
-- Improving human-in-the-loop AI quality systems
+- Integrating AI into practical applications with human oversight
 - Creating automation that turns unstructured information into usable actions
 - Connecting stakeholder requirements to deployable technical solutions
 - Writing clear engineering documentation and case studies
 
 ### Open to opportunities in
 
-`Frontend Engineering` · `Healthcare Software` · `Technical Solutions` · `Forward-Deployed Engineering` · `AI Workflow and Evaluation` · `Healthcare Data and RCM`
+**Fully remote, full-time roles**
+
+`Software Engineering` · `Frontend Development` · `Full-Stack Development` · `Web Development` · `Software Testing` · `Web Accessibility` · `Workflow Automation`
 
 ---
 
@@ -277,19 +328,19 @@ I write about the reasoning behind my projects, including workflow design, techn
 
 I am open to conversations about:
 
-- **Frontend and HealthTech roles**
-- **Forward-deployed and technical solutions opportunities**
-- **Healthcare workflow, RCM, and dashboard projects**
-- **AI quality, evaluation, and human-in-the-loop workflows**
+- **Fully remote, full-time software engineering and frontend/full-stack roles**
+- **Software testing, accessibility, and technical implementation**
+- **Healthcare software and RCM applications**
+- **Practical AI integration and application development**
 - **Workflow automation and API integrations**
 - **Nonprofit, community, and mission-driven technology projects**
 - **Open-source and professional collaboration**
 
-Whether you are hiring, exploring a project, or interested in collaborating, you can schedule a short introductory conversation below.
+Whether you are hiring or interested in collaborating, you can request an introductory conversation below. Read [professional recommendations from clients and colleagues](https://code.tabitha.dev/#recommendations).
 
 <div align="center">
 
-[![Schedule a Conversation](https://img.shields.io/badge/Schedule_a_Conversation-Book_a_Call-16A34A?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://code.tabitha.dev/code/Schedule-a-Meeting/index.html)
+[![Schedule a Conversation](https://img.shields.io/badge/Schedule_a_Conversation-Book_a_Call-16A34A?style=for-the-badge&logo=googlecalendar&logoColor=white)](https://code.tabitha.dev/code/Schedule-a-Meeting/)
 
 **Prefer email?** [tabitha-dev@outlook.com](mailto:tabitha-dev@outlook.com)
 
